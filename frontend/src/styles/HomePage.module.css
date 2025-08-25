@@ -1,0 +1,180 @@
+/* src/styles/HomePage.module.css */
+
+.container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: var(--page-bg-start);
+  color: var(--page-text);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: background 0.3s, color 0.3s;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.title {
+  font-family: var(--font-headings);
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin: 0.5rem 0 1rem;
+}
+
+.text {
+  font-size: 1rem;
+  color: var(--color-secondary);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+/* ===== Botón Volver ===== */
+.backButton {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 1rem;
+}
+.backButton:hover {
+  text-decoration: underline;
+}
+
+/* ===== New KPI Grid ===== */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* ===== Stat Cards ===== */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  column-gap: 1rem;
+  row-gap: 3rem;
+  padding-bottom: 5rem;
+}
+
+.card {
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 1.25rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, opacity 0.2s;
+}
+.card:hover {
+  opacity: 0.9;
+}
+.cardSelected {
+  box-shadow: 0 0 0 3px var(--color-primary);
+}
+
+.card i.fa {
+  font-size: 1.5rem;
+  min-width: 1.5rem;
+}
+
+.cardValue {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.cardLabel {
+  font-size: 0.85rem;
+  color: var(--page-text);
+}
+
+/* ===== Charts ===== */
+.chartsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding-top: 3rem;
+}
+
+.chartCard {
+  background: var(--sidebar-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  color: var(--sidebar-text);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+  overflow: visible;
+}
+.chartCard h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: var(--page-text);
+}
+
+/* ===== SLA Table ===== */
+.slaSection {
+  margin-top: 2rem;
+  background: var(--sidebar-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  color: var(--sidebar-text);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+}
+.slaSection h3 {
+  margin-top: 0;
+  color: var(--page-text);
+}
+.slaTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+.slaTable th, .slaTable td {
+  padding: 0.5rem;
+  border: 1px solid var(--separator);
+  text-align: left;
+  font-size: 0.9rem;
+}
+.slaTable th {
+  background: var(--sidebar-hover);
+}
+
+/* ===== Detail Section ===== */
+.detailSection {
+  margin-top: 2rem;
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: background 0.3s, color 0.3s;
+}
+.detailSection h3 {
+  margin-top: 0;
+  color: var(--page-text);
+}
+.detailTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.detailTable th, .detailTable td {
+  padding: 0.5rem;
+  border: 1px solid var(--separator);
+}
+.detailTable th {
+  background: var(--sidebar-hover);
+}
+
+@media (max-width: 768px) {
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+}

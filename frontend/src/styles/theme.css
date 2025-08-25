@@ -1,0 +1,45 @@
+/* src/styles/theme.css */
+
+/* ========= TEMA POR DEFECTO (dark) ========= */
+:root {
+    /* Sidebar */
+    --sidebar-bg: #1f2a36;
+    --sidebar-text: #ecf0f1;
+    --sidebar-hover: #28343a;
+    --active-item: #e67e22;
+    --separator: #3b4a57;
+  
+    /* Tipografía */
+    --font-ui: 'Inter', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+    --font-headings: 'Poppins', sans-serif;
+  
+    /* Colores de página (dark) */
+    --page-bg-start: #121212;
+    --page-bg-end:   #1e1e1e;
+    --page-text:     #e0e0e0;
+  
+    /* Colores “componentes” */
+    --color-primary:   #007bff;
+    --color-secondary: #6c757d;
+  }
+  
+  /* ========= OVERRIDES TEMA LIGHT ========= */
+  :root[data-theme="light"] {
+    /* Sidebar */
+    --sidebar-bg: #f8f9fa;
+    --sidebar-text: #2c3e50;
+    --sidebar-hover: #e3e3e3;
+    --active-item: #007bff;
+    --separator: #ced4da;
+  
+    /* Colores de página (light) */
+    --page-bg-start: #ffffff;
+    --page-bg-end:   #f8f9fa;
+    --page-text:     #343a40;
+  
+    /* Colores “componentes” */
+    --color-primary:   #007bff;
+    --color-secondary: #6c757d;
+  }
+  

@@ -1,0 +1,48 @@
+/* src/styles/global.css */
+
+/* Aplica el fondo y el texto a todo el <body> */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    color: var(--page-text);
+    background: linear-gradient(
+      to bottom,
+      var(--page-bg-start),
+      var(--page-bg-end)
+    );
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Encabezados y enlaces también usan variables */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headings);
+    color: var(--page-text);
+  }
+  
+  a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  a:hover {
+    color: var(--color-secondary);
+  }
+  
+  /* Ejemplo de contenedor principal */
+  .main-content {
+    padding: 1rem;
+    background: transparent; /* hereda el fondo de body */
+    min-height: 100vh;       /* para que cubra toda la altura */
+  }
+  
+  /* Si usas cards o secciones */
+  .card {
+    background-color: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    border: 1px solid var(--separator);
+    border-radius: 4px;
+    padding: 1rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  

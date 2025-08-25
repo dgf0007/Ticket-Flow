@@ -1,0 +1,32 @@
+/* src/styles/LogoutPage.module.css */
+/* (removed its own :root; uses theme variables) */
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-body);
+  color: var(--sidebar-text);
+}
+
+.container i.fa-spinner {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.error {
+  background: #fdecea;
+  color: #c0392b;
+  padding: 1rem;
+  border-radius: 4px;
+  max-width: 300px;
+  text-align: center;
+}
+
+.error pre {
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin-top: 0.5rem;
+}
